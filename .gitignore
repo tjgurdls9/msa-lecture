@@ -31,3 +31,8 @@ msa-lecture-images.part.*
 
 # 강의 제공 자료
 Agile_MSA_실습_가이드_수정.pdf
+
+# Local environment; tracked examples contain lab defaults only.
+.env
+.env.*
+!.env.example

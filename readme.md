@@ -94,3 +94,14 @@ npm run dev
 
 ## 브라우저에서 접속
 http://localhost:3000 
+
+## 로컬 환경 파일
+
+환경 파일은 실습 기본값을 담은 `.env.example`로 관리합니다. 최초 실행 전에 복사합니다.
+
+```sh
+cp recommend-service/.env.example recommend-service/.env
+cp vue-frontend/.env.example vue-frontend/.env
+```
+
+개인 `.env`는 로컬에 보존하고 Git에서 제외합니다.
